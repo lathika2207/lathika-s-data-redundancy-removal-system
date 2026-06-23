@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lathika's Data Redundancy Removal System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Lathika's Data Redundancy Removal System</h1>
+
+  <div class="card">
+    <input type="text" id="name" placeholder="Enter Name">
+    <input type="email" id="email" placeholder="Enter Email">
+    <button onclick="addData()">Add Data</button>
+  </div>
+
+  <div class="status" id="status"></div>
+
+  <div class="stats">
+    <p>Total Stored: <span id="total">0</span></p>
+    <p>Duplicates Removed: <span id="duplicates">0</span></p>
+  </div>
+
+  <div class="data-list" id="dataList"></div>
+</div>
+
+<script src="database.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
